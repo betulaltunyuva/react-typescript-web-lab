@@ -300,3 +300,4 @@ Software Engineering Student
 Built with React, TypeScript, Tailwind CSS, and curiosity.
 
 </div>
+ 
