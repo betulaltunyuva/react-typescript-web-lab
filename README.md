@@ -122,7 +122,7 @@ flowchart LR
     A["public/data/projects.json"] -->|fetch| B["projectService.ts<br/>fetchProjects()"]
     B --> C["ProjectList.tsx"]
     D["ProjectFilter.tsx<br/>search · category · sort"] -->|filter state| C
-    C -->|applyFilters()| E["projectHelpers.ts"]
+    C -->|"applyFilters()"| E["projectHelpers.ts"]
     E --> F["Project cards"]
 ```
 
