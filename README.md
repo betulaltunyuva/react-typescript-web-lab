@@ -1,303 +1,235 @@
 <div align="center">
 
+<img src="public/favicon.svg" width="72" alt="Logo" />
+
 # React TypeScript Web Lab
 
-### A modern and responsive developer portfolio built with React, TypeScript, Vite, and Tailwind CSS
+**A modern, responsive developer portfolio built with React, TypeScript, Vite, and Tailwind CSS**
 
-[![CI](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/main.yml?branch=main\&style=flat-square\&label=CI)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/main.yml)
-[![Deploy](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/deploy.yml?branch=main\&style=flat-square\&label=Deploy)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/deploy.yml)
-![React](https://img.shields.io/badge/React-19.2-61DAFB?style=flat-square\&logo=react\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-7.3-646CFF?style=flat-square\&logo=vite\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.2-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+[![CI](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/main.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/main.yml)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/deploy.yml?branch=main&style=for-the-badge&label=Deploy&logo=githubpages&logoColor=white)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/deploy.yml)
+[![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
 
-[Live Demo](https://betulaltunyuva.github.io/react-typescript-web-lab/) · [GitHub Repository](https://github.com/betulaltunyuva/react-typescript-web-lab)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript_5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+### [🌐 View the Live Portfolio →](https://betulaltunyuva.github.io/react-typescript-web-lab/)
+
+<br>
+
+<img src="web-images/portfolio-home.png" alt="Portfolio home page" width="100%" />
 
 </div>
 
-## About the Project
+---
 
-React TypeScript Web Lab is a responsive portfolio application created to present my software projects, technical skills, and development interests through a clear and interactive interface.
+## 📖 About
 
-The project started as a university web-development exercise and was later redesigned as a modern personal portfolio. It demonstrates component-based architecture, type-safe development, reusable interface elements, responsive layouts, project filtering, form validation, theme management, automated quality checks, and continuous deployment.
+React TypeScript Web Lab is my personal portfolio. It presents my software projects, technical skills, and areas of interest through a clean, interactive interface.
 
-## Live Website
+It started as a university web-development exercise and was later redesigned into a full portfolio. Along the way it became a place to practise component-based architecture, type-safe development, accessible UI, and automated delivery with CI/CD.
 
-The portfolio is published with GitHub Pages:
+<details>
+<summary><b>📌 Table of Contents</b></summary>
 
-[Open the Live Portfolio](https://betulaltunyuva.github.io/react-typescript-web-lab/)
+- [Screenshots](#-screenshots)
+- [Highlights](#-highlights)
+- [Featured Projects](#️-featured-projects)
+- [Tech Stack](#️-tech-stack)
+- [How It Works](#-how-it-works)
+- [Getting Started](#-getting-started)
+- [CI/CD](#-cicd)
+- [Roadmap](#️-roadmap)
+- [License](#-license)
 
-## Features
+</details>
 
-* Modern and responsive portfolio design
-* Light and dark theme support
-* Theme preference saved in local storage
-* Sticky and responsive navigation
-* Mobile navigation menu
-* Personal introduction and developer profile
-* Categorized technical skills
-* Real GitHub project information
-* Project search functionality
-* Category-based project filtering
-* Sorting by year and title
-* Custom colors and icons for each project
-* External GitHub repository links
-* Frontend contact-form demonstration
-* Client-side form validation
-* Loading, empty, success, and error states
-* Keyboard-accessible navigation
-* Automated lint and build checks
-* Automatic GitHub Pages deployment
+---
 
-## Featured Projects
+## 📸 Screenshots
 
-The portfolio currently includes the following projects:
+<table>
+  <tr>
+    <td width="50%" align="center"><b>☀️ Light Theme</b></td>
+    <td width="50%" align="center"><b>🌙 Dark Theme</b></td>
+  </tr>
+  <tr>
+    <td><img src="web-images/portfolio-home.png" alt="Light theme" /></td>
+    <td><img src="web-images/portfolio-dark.png" alt="Dark theme" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>🗂️ Project Cards</b></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="web-images/portfolio-projects.png" alt="Project cards" /></td>
+  </tr>
+</table>
 
-| Project                      | Field                              | Main Technologies              |
-| ---------------------------- | ---------------------------------- | ------------------------------ |
-| NetWatch                     | Cybersecurity                      | Python, Flask, Scapy, SQLite   |
-| AI BiBite                    | Mobile and Artificial Intelligence | Flutter, Dart, Supabase, AI    |
-| PatiMap                      | Full Stack                         | Flutter, Dart, Supabase, AI    |
-| YOLOv8 Person Counting       | Computer Vision                    | Python, YOLOv8, OpenCV, Gradio |
-| Breast Cancer Classification | Machine Learning                   | Python, Scikit-learn, Pandas   |
-| Wine Classification          | Machine Learning                   | Python, Scikit-learn, KNN      |
+---
 
-Project information is stored in `public/data/projects.json` and loaded asynchronously by the application.
+## ✨ Highlights
 
-## Technologies
+| | Feature | Details |
+|---|---|---|
+| 🎨 | **Responsive design** | Mobile-first layout with a sticky header and a mobile navigation menu |
+| 🌗 | **Light & dark themes** | Remembers your choice in `localStorage` and falls back to the system preference |
+| 🔍 | **Project explorer** | Search by title, description, or technology; filter by category; sort by year or title |
+| 📝 | **Validated contact form** | Required fields, email format, minimum lengths, plus loading and success states |
+| ♿ | **Accessibility** | Semantic HTML, a skip-to-content link, ARIA attributes, labelled inputs, and keyboard navigation |
+| ⚡ | **Async data loading** | Projects are loaded from JSON, with loading, empty, and error states |
+| 🚀 | **Automated delivery** | Every push is linted, built, and deployed to GitHub Pages |
 
-| Technology     | Purpose                                    |
-| -------------- | ------------------------------------------ |
-| React 19       | Component-based user-interface development |
-| TypeScript 5.9 | Static type checking                       |
-| Vite 7         | Development server and production build    |
-| Tailwind CSS 4 | Responsive interface styling               |
-| React Router   | Application routing                        |
-| ESLint         | Code-quality analysis                      |
-| JSON           | Local project data source                  |
-| GitHub Actions | Automated quality checks and deployment    |
-| GitHub Pages   | Public website hosting                     |
+> [!NOTE]
+> The contact form is a frontend demo. It validates input but does not send messages to a backend.
 
-## Project Structure
+---
+
+## 🗂️ Featured Projects
+
+The portfolio currently showcases these projects:
+
+| Project | Field | Main Technologies |
+|---|---|---|
+| 🛡️ [NetWatch](https://github.com/betulaltunyuva/netwatch) | Cybersecurity | Python, Flask, Scapy, SQLite |
+| 🥗 [AI BiBite](https://github.com/betulaltunyuva/ai-bibite) | Mobile & AI | Flutter, Dart, Supabase, AI |
+| 🐾 [PatiMap](https://github.com/betulaltunyuva/pati-map) | Full Stack | Flutter, Dart, Supabase, AI |
+| 👁️ [YOLOv8 Person Counting](https://github.com/betulaltunyuva/yolov8-person-counting) | Computer Vision | Python, YOLOv8, OpenCV, Gradio |
+| 🔬 [Breast Cancer Classification](https://github.com/betulaltunyuva/breast-cancer-decision-tree-classification) | Machine Learning | Python, Scikit-learn, Pandas |
+| 🍷 [Wine Classification](https://github.com/betulaltunyuva/wine-classification-project) | Machine Learning | Python, Scikit-learn, KNN |
+
+Want to add a project? Just add an entry to [`public/data/projects.json`](public/data/projects.json). No code changes are needed.
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| **React 19** | Component-based UI |
+| **TypeScript 5.9** | Static type checking |
+| **Vite 7** | Dev server and production build |
+| **Tailwind CSS 4** | Utility-first, responsive styling |
+| **ESLint** | Code-quality checks |
+| **GitHub Actions** | CI checks and deployment |
+| **GitHub Pages** | Hosting |
+
+---
+
+## 🧩 How It Works
+
+Project data lives in a static JSON file and flows through a small service and helper layer before reaching the UI:
+
+```mermaid
+flowchart LR
+    A["public/data/projects.json"] -->|fetch| B["projectService.ts<br/>fetchProjects()"]
+    B --> C["ProjectList.tsx"]
+    D["ProjectFilter.tsx<br/>search · category · sort"] -->|filter state| C
+    C -->|applyFilters()| E["projectHelpers.ts"]
+    E --> F["Project cards"]
+```
+
+<details>
+<summary><b>📁 Project Structure</b></summary>
 
 ```text
 react-typescript-web-lab/
-├── .github/
-│   └── workflows/
-│       ├── deploy.yml
-│       └── main.yml
+├── .github/workflows/
+│   ├── main.yml            # CI: lint + build on Node 20/22/24
+│   └── deploy.yml          # Deploy to GitHub Pages
 ├── public/
-│   ├── data/
-│   │   └── projects.json
-│   └── favicon.svg
+│   └── data/projects.json  # Project data source
 ├── src/
 │   ├── components/
-│   │   ├── forms/
-│   │   │   ├── ContactForm.tsx
-│   │   │   └── ProjectFilter.tsx
-│   │   ├── layout/
-│   │   │   ├── Footer.tsx
-│   │   │   └── Header.tsx
-│   │   ├── sections/
-│   │   │   ├── About.tsx
-│   │   │   ├── ContactSection.tsx
-│   │   │   ├── Hero.tsx
-│   │   │   ├── ProjectList.tsx
-│   │   │   └── Skills.tsx
-│   │   └── ui/
-│   ├── services/
-│   │   └── projectService.ts
-│   ├── styles/
-│   ├── types/
-│   │   └── project.ts
-│   ├── utils/
-│   │   └── projectHelpers.ts
+│   │   ├── forms/          # ContactForm, ProjectFilter
+│   │   ├── layout/         # Header, Footer
+│   │   ├── sections/       # Hero, About, Skills, ProjectList, ContactSection
+│   │   └── ui/             # Alert, Button, Card, Input
+│   ├── services/           # projectService.ts
+│   ├── styles/             # Design tokens
+│   ├── types/              # Project type definitions
+│   ├── utils/              # Search, filter, and sort helpers
 │   ├── App.tsx
-│   ├── index.css
 │   └── main.tsx
+├── web-images/             # README screenshots
 ├── CSS-DECISIONS.md
-├── LICENSE
-├── README.md
-├── eslint.config.js
-├── index.html
-├── package.json
-├── package-lock.json
-├── tsconfig.app.json
-├── tsconfig.json
-├── tsconfig.node.json
 └── vite.config.ts
 ```
 
-## Installation
+</details>
 
-### 1. Clone the repository
+Curious about the styling choices? Breakpoints, layout decisions, and design tokens are explained in [**CSS-DECISIONS.md**](CSS-DECISIONS.md).
+
+---
+
+## 🚀 Getting Started
+
+**Requirements:** Node.js 20.19 or newer
 
 ```bash
 git clone https://github.com/betulaltunyuva/react-typescript-web-lab.git
 cd react-typescript-web-lab
-```
-
-### 2. Install the dependencies
-
-```bash
 npm install
-```
-
-### 3. Start the development server
-
-```bash
 npm run dev
 ```
 
-Open the local address displayed in the terminal, usually:
+Then open the address shown in the terminal (usually `http://localhost:5173/react-typescript-web-lab/`).
 
-```text
-http://localhost:5173
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Type-check and create a production build |
+| `npm run lint` | Run ESLint |
+| `npm run preview` | Preview the production build locally |
+
+> [!TIP]
+> The site is served under the `/react-typescript-web-lab/` base path (see `vite.config.ts`). When loading files from `public/`, prefix them with `import.meta.env.BASE_URL` so they also work on GitHub Pages.
+
+---
+
+## 🔄 CI/CD
+
+```mermaid
+flowchart LR
+    P["Push / PR to main"] --> I["npm ci"] --> L["ESLint"] --> B["Build"]
+    B -->|CI| N["✅ Node 20 · 22 · 24"]
+    B -->|push to main| D["🚀 GitHub Pages"]
 ```
 
-## Available Commands
+- **[CI](.github/workflows/main.yml)** runs on every push and pull request to `main`, testing on Node.js 20, 22, and 24.
+- **[Deploy](.github/workflows/deploy.yml)** builds the site and publishes it to GitHub Pages after every push to `main`.
 
-| Command           | Description                           |
-| ----------------- | ------------------------------------- |
-| `npm run dev`     | Starts the Vite development server    |
-| `npm run build`   | Creates a production build            |
-| `npm run lint`    | Runs ESLint code-quality checks       |
-| `npm run preview` | Previews the production build locally |
+---
 
-## Project Filtering
+## 🗺️ Roadmap
 
-Users can explore the project collection by:
+- [x] Responsive layout with light and dark themes
+- [x] Project search, filtering, and sorting
+- [x] Automated CI and GitHub Pages deployment
+- [ ] Connect the contact form to a backend service
+- [ ] Add automated component tests
+- [ ] Add individual project detail pages
+- [ ] Add page-transition animations
+- [ ] Add multilingual (TR / EN) support
 
-* Searching project titles
-* Searching descriptions and technologies
-* Filtering projects by category
-* Sorting projects by year
-* Sorting projects alphabetically
-* Opening the associated GitHub repositories
+---
 
-The available project categories include:
+## 📄 License
 
-* Mobile
-* Full Stack
-* Machine Learning
-* Cybersecurity
-
-## Theme Management
-
-The theme button in the navigation bar switches between light and dark appearances.
-
-The selected preference is stored using `localStorage`. If the user has not previously selected a theme, the application checks the operating system’s preferred color scheme.
-
-## Contact Form
-
-The contact form demonstrates:
-
-* Required-field validation
-* Email-format validation
-* Minimum character validation
-* Subject selection
-* Loading state
-* Success state
-* Accessible form labels
-* Clear validation messages
-
-The form is a frontend demonstration. It validates the entered information but does not send messages to a backend service.
-
-## Accessibility
-
-The interface includes:
-
-* Semantic HTML elements
-* A skip-to-content link
-* Accessible form labels
-* ARIA attributes
-* Keyboard-accessible navigation
-* Visible interaction states
-* Descriptive link text
-* Responsive typography and layouts
-* Light and dark theme contrast
-
-## Continuous Integration
-
-GitHub Actions runs automatically after every push and pull request to the `main` branch.
-
-The CI workflow performs the following operations:
-
-1. Downloads the repository
-2. Sets up Node.js
-3. Installs dependencies with `npm ci`
-4. Runs ESLint
-5. Creates a production build
-
-The application is checked with:
-
-* Node.js 20
-* Node.js 22
-* Node.js 24
-
-The CI workflow is stored in:
-
-```text
-.github/workflows/main.yml
-```
-
-## Deployment
-
-The portfolio is automatically deployed to GitHub Pages after changes are pushed to the `main` branch.
-
-The deployment workflow:
-
-1. Downloads the repository
-2. Sets up Node.js
-3. Installs project dependencies
-4. Runs ESLint
-5. Creates the production build
-6. Uploads the generated website
-7. Deploys the website to GitHub Pages
-
-The deployment workflow is stored in:
-
-```text
-.github/workflows/deploy.yml
-```
-
-Live website:
-
-https://betulaltunyuva.github.io/react-typescript-web-lab/
-
-## CSS Documentation
-
-Detailed explanations of the project’s responsive strategy, breakpoints, layout choices, and design decisions are available in:
-
-[CSS Decisions](CSS-DECISIONS.md)
-
-## Future Improvements
-
-* Connect the contact form to a backend service
-* Add automated component tests
-* Add individual project detail pages
-* Add page-transition animations
-* Improve project-card interactions
-* Add multilingual interface support
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## Author
-
-**Betül Altunyuva**
-
-Software Engineering Student
-
-[GitHub Profile](https://github.com/betulaltunyuva)
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
 <div align="center">
 
-Built with React, TypeScript, Tailwind CSS, and curiosity.
+### 👩‍💻 Betül Altunyuva
+
+Software Engineering Student
+
+[![GitHub](https://img.shields.io/badge/GitHub-betulaltunyuva-181717?style=for-the-badge&logo=github)](https://github.com/betulaltunyuva)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://betulaltunyuva.github.io/react-typescript-web-lab/)
+
+<sub>Built with React, TypeScript, Tailwind CSS, and curiosity ✨</sub>
 
 </div>
- 
