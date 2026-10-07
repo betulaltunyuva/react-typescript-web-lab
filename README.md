@@ -1,25 +1,21 @@
 <div align="center">
 
-<img src="public/favicon.svg" width="72" alt="Logo" />
-
-# React TypeScript Web Lab
-
-**A modern, responsive developer portfolio built with React, TypeScript, Vite, and Tailwind CSS**
-
-[![CI](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/main.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/main.yml)
-[![Deploy](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/deploy.yml?branch=main&style=for-the-badge&label=Deploy&logo=githubpages&logoColor=white)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/deploy.yml)
-[![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge)](LICENSE)
-
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript_5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-### [🌐 View the Live Portfolio →](https://betulaltunyuva.github.io/react-typescript-web-lab/)
+<a href="https://betulaltunyuva.github.io/react-typescript-web-lab/">
+  <img src="web-images/banner.svg" alt="React TypeScript Web Lab — a modern, responsive developer portfolio" width="100%" />
+</a>
 
 <br>
+<br>
 
-<img src="web-images/portfolio-home.png" alt="Portfolio home page" width="100%" />
+[![CI](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/main.yml?branch=main&style=flat-square&label=CI)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/main.yml)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/deploy.yml?branch=main&style=flat-square&label=Deploy)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/deploy.yml)
+![React](https://img.shields.io/badge/React-19.2-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7.3-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.2-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+**[🌐 Live Demo](https://betulaltunyuva.github.io/react-typescript-web-lab/)** · **[📸 Screenshots](#-screenshots)** · **[🚀 Getting Started](#-getting-started)**
 
 </div>
 

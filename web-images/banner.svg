@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="React TypeScript Web Lab — Betül Altunyuva's developer portfolio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="0.55" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card">
+      <rect width="1280" height="320" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#glow)"/>
+    <circle cx="70" cy="300" r="120" fill="#ffffff" fill-opacity="0.06"/>
+    <circle cx="1210" cy="30" r="90" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="2"/>
+  </g>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <!-- Logo -->
+    <rect x="72" y="64" width="56" height="56" rx="14" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-opacity="0.35"/>
+    <text x="100" y="101" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">BA</text>
+    <text x="144" y="99" font-size="20" font-weight="600" fill="#ffffff" fill-opacity="0.9">Betül Altunyuva</text>
+
+    <!-- Title -->
+    <text x="72" y="190" font-size="54" font-weight="800" fill="#ffffff" letter-spacing="-1">React TypeScript Web Lab</text>
+    <text x="74" y="232" font-size="22" fill="#ffffff" fill-opacity="0.85">A modern, responsive developer portfolio</text>
+
+    <!-- Tech pills -->
+    <g font-size="15" font-weight="600" fill="#ffffff">
+      <rect x="72" y="256" width="78" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/>
+      <text x="111" y="276" text-anchor="middle">React</text>
+      <rect x="160" y="256" width="112" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/>
+      <text x="216" y="276" text-anchor="middle">TypeScript</text>
+      <rect x="282" y="256" width="66" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/>
+      <text x="315" y="276" text-anchor="middle">Vite</text>
+      <rect x="358" y="256" width="122" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/>
+      <text x="419" y="276" text-anchor="middle">Tailwind CSS</text>
+    </g>
+  </g>
+
+  <!-- Code window, echoing the site's hero -->
+  <g transform="translate(860 56)" font-family="Consolas, 'Cascadia Code', Menlo, monospace" font-size="15">
+    <rect width="348" height="208" rx="16" fill="#0b1020" fill-opacity="0.92" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="24" cy="24" r="6" fill="#ff5f57"/>
+    <circle cx="44" cy="24" r="6" fill="#febc2e"/>
+    <circle cx="64" cy="24" r="6" fill="#28c840"/>
+    <text x="86" y="29" font-size="13" fill="#94a3b8">developer.ts</text>
+    <line x1="0" y1="46" x2="348" y2="46" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="24" y="78"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> developer = {</tspan></text>
+    <text x="44" y="104"><tspan fill="#93c5fd">role</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#86efac">"Software Engineer"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+    <text x="44" y="130"><tspan fill="#93c5fd">stack</tspan><tspan fill="#e2e8f0">: [</tspan><tspan fill="#86efac">"React"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">"TS"</tspan><tspan fill="#e2e8f0">],</tspan></text>
+    <text x="44" y="156"><tspan fill="#93c5fd">learning</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#fbbf24">true</tspan></text>
+    <text x="24" y="182" fill="#e2e8f0">};</text>
+  </g>
+</svg>
