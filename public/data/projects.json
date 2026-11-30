@@ -31,32 +31,12 @@
   },
   {
     "id": 4,
-    "title": "YOLOv8 Person Counting",
-    "description": "A video-based person detection and frame-level counting application built with YOLOv8 and OpenCV.",
-    "tech": ["Python", "YOLOv8", "OpenCV", "Gradio"],
+    "title": "Smart Human Counting",
+    "description": "Counts people in crowded videos with a YOLO26n model fine-tuned on my own hand-labeled dataset and ByteTrack tracking.",
+    "tech": ["Python", "YOLO26", "Roboflow", "ByteTrack"],
     "year": 2026,
     "category": "machine-learning",
     "featured": true,
     "sourceUrl": "https://github.com/betulaltunyuva/yolov8-person-counting"
-  },
-  {
-    "id": 5,
-    "title": "Breast Cancer Classification",
-    "description": "A machine learning project comparing Decision Tree models using Gini and Entropy criteria.",
-    "tech": ["Python", "Scikit-learn", "Pandas"],
-    "year": 2026,
-    "category": "machine-learning",
-    "featured": false,
-    "sourceUrl": "https://github.com/betulaltunyuva/breast-cancer-decision-tree-classification"
-  },
-  {
-    "id": 6,
-    "title": "Wine Classification",
-    "description": "A machine learning project comparing Decision Tree and K-Nearest Neighbors classifiers on the Wine dataset.",
-    "tech": ["Python", "Scikit-learn", "KNN"],
-    "year": 2026,
-    "category": "machine-learning",
-    "featured": false,
-    "sourceUrl": "https://github.com/betulaltunyuva/wine-classification-project"
   }
 ]
