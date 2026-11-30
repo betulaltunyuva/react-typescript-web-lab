@@ -91,9 +91,7 @@ The portfolio currently showcases these projects:
 | 🛡️ [NetWatch](https://github.com/betulaltunyuva/netwatch) | Cybersecurity | Python, Flask, Scapy, SQLite |
 | 🥗 [AI BiBite](https://github.com/betulaltunyuva/ai-bibite) | Mobile & AI | Flutter, Dart, Supabase, AI |
 | 🐾 [PatiMap](https://github.com/betulaltunyuva/pati-map) | Full Stack | Flutter, Dart, Supabase, AI |
-| 👁️ [YOLOv8 Person Counting](https://github.com/betulaltunyuva/yolov8-person-counting) | Computer Vision | Python, YOLOv8, OpenCV, Gradio |
-| 🔬 [Breast Cancer Classification](https://github.com/betulaltunyuva/breast-cancer-decision-tree-classification) | Machine Learning | Python, Scikit-learn, Pandas |
-| 🍷 [Wine Classification](https://github.com/betulaltunyuva/wine-classification-project) | Machine Learning | Python, Scikit-learn, KNN |
+| 👁️ [Smart Human Counting](https://github.com/betulaltunyuva/yolov8-person-counting) | Computer Vision | Python, YOLO26, Roboflow, ByteTrack |
 
 Want to add a project? Just add an entry to [`public/data/projects.json`](public/data/projects.json). No code changes are needed.
 

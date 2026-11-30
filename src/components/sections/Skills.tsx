@@ -36,7 +36,7 @@ const skillGroups = [
       "Python",
       "Scikit-learn",
       "Pandas",
-      "YOLOv8",
+      "YOLO26",
       "OpenCV",
       "Matplotlib",
     ],

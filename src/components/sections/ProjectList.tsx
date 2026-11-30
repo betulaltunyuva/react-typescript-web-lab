@@ -36,23 +36,11 @@ const projectVisuals: Record<string, ProjectVisual> = {
     gradient: "from-orange-400 via-rose-500 to-pink-600",
     shadow: "shadow-rose-500/20",
   },
-  "YOLOv8 Person Counting": {
+  "Smart Human Counting": {
     icon: "👁️",
     label: "Computer Vision",
     gradient: "from-violet-500 via-purple-600 to-fuchsia-600",
     shadow: "shadow-violet-500/20",
-  },
-  "Breast Cancer Classification": {
-    icon: "🔬",
-    label: "Machine Learning",
-    gradient: "from-pink-500 via-rose-500 to-red-600",
-    shadow: "shadow-rose-500/20",
-  },
-  "Wine Classification": {
-    icon: "🍷",
-    label: "Data Classification",
-    gradient: "from-red-500 via-rose-700 to-violet-800",
-    shadow: "shadow-red-500/20",
   },
 };
 
