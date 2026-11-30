@@ -92,6 +92,10 @@ The portfolio currently showcases these projects:
 | 🥗 [AI BiBite](https://github.com/betulaltunyuva/ai-bibite) | Mobile & AI | Flutter, Dart, Supabase, AI |
 | 🐾 [PatiMap](https://github.com/betulaltunyuva/pati-map) | Full Stack | Flutter, Dart, Supabase, AI |
 | 👁️ [Smart Human Counting](https://github.com/betulaltunyuva/yolov8-person-counting) | Computer Vision | Python, YOLO26, Roboflow, ByteTrack |
+| 🔎 [AI Research Assistant](https://github.com/betulaltunyuva/ai-research-assistant) | AI & LLM | Python, LangChain, FAISS, FastAPI, Docker |
+| 🎓 [LearnLens AI](https://github.com/betulaltunyuva/learnlens-ai) | AI & LLM | Python, Gemini, RAG, Streamlit |
+| 🌐 [Self-Healing SDN](https://github.com/betulaltunyuva/smart-sdn-gns3) | Networking | Python, OpenFlow, OS-Ken, GNS3 |
+| 🧩 [SOM Customer Segmentation](https://github.com/betulaltunyuva/som-customer-segmentation) | Machine Learning | Python, SOM, K-Means, Pandas |
 
 Want to add a project? Just add an entry to [`public/data/projects.json`](public/data/projects.json). No code changes are needed.
 

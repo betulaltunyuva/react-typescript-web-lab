@@ -38,5 +38,45 @@
     "category": "machine-learning",
     "featured": true,
     "sourceUrl": "https://github.com/betulaltunyuva/yolov8-person-counting"
+  },
+  {
+    "id": 5,
+    "title": "AI Research Assistant",
+    "description": "A multi-agent research platform with live web search, RAG over your documents, persistent memory, and automated answer verification.",
+    "tech": ["Python", "LangChain", "FAISS", "FastAPI", "Docker"],
+    "year": 2026,
+    "category": "machine-learning",
+    "featured": true,
+    "sourceUrl": "https://github.com/betulaltunyuva/ai-research-assistant"
+  },
+  {
+    "id": 6,
+    "title": "LearnLens AI",
+    "description": "A multimodal, source-grounded adaptive tutor that learns from your own PDFs, slides, and lecture videos. Built for the Multimodal AI Hackathon 2026.",
+    "tech": ["Python", "Gemini", "RAG", "Streamlit"],
+    "year": 2026,
+    "category": "machine-learning",
+    "featured": true,
+    "sourceUrl": "https://github.com/betulaltunyuva/learnlens-ai"
+  },
+  {
+    "id": 7,
+    "title": "Self-Healing SDN",
+    "description": "A multi-agent OpenFlow controller that discovers the topology at runtime, detects link failures, and reroutes traffic automatically.",
+    "tech": ["Python", "OpenFlow", "OS-Ken", "GNS3"],
+    "year": 2026,
+    "category": "cybersecurity",
+    "featured": true,
+    "sourceUrl": "https://github.com/betulaltunyuva/smart-sdn-gns3"
+  },
+  {
+    "id": 8,
+    "title": "SOM Customer Segmentation",
+    "description": "Unsupervised clustering of mall shoppers and 8,950 credit card users with Self-Organizing Maps and K-Means.",
+    "tech": ["Python", "SOM", "K-Means", "Pandas"],
+    "year": 2026,
+    "category": "machine-learning",
+    "featured": false,
+    "sourceUrl": "https://github.com/betulaltunyuva/som-customer-segmentation"
   }
 ]
