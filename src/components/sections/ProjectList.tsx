@@ -42,6 +42,30 @@ const projectVisuals: Record<string, ProjectVisual> = {
     gradient: "from-violet-500 via-purple-600 to-fuchsia-600",
     shadow: "shadow-violet-500/20",
   },
+  "AI Research Assistant": {
+    icon: "🔎",
+    label: "Multi-Agent AI",
+    gradient: "from-sky-500 via-indigo-600 to-violet-700",
+    shadow: "shadow-indigo-500/20",
+  },
+  "LearnLens AI": {
+    icon: "🎓",
+    label: "Adaptive AI Tutor",
+    gradient: "from-amber-400 via-orange-500 to-rose-600",
+    shadow: "shadow-orange-500/20",
+  },
+  "Self-Healing SDN": {
+    icon: "🌐",
+    label: "Software-Defined Networking",
+    gradient: "from-teal-400 via-cyan-600 to-blue-700",
+    shadow: "shadow-cyan-500/20",
+  },
+  "SOM Customer Segmentation": {
+    icon: "🧩",
+    label: "Unsupervised Learning",
+    gradient: "from-lime-400 via-emerald-500 to-teal-600",
+    shadow: "shadow-emerald-500/20",
+  },
 };
 
 const defaultVisual: ProjectVisual = {
