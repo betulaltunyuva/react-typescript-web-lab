@@ -14,7 +14,7 @@ const focusAreas = [
   {
     icon: "🧠",
     title: "Machine Learning",
-    description: "Data-driven classification and computer vision projects",
+    description: "Clinical prediction, clustering and computer vision projects",
     color: "from-rose-500 to-orange-500",
   },
   {
@@ -53,15 +53,15 @@ export default function About() {
 
             <p className="mt-5 leading-7 text-slate-600 dark:text-slate-400">
               My projects include AI-powered mobile applications, network
-              monitoring tools, computer vision systems, classification
-              models, and responsive web interfaces. Each project helps me
+              monitoring tools, computer vision systems, clinical
+              prediction models, and responsive web interfaces. Each project helps me
               strengthen both my technical knowledge and problem-solving
               skills.
             </p>
 
             <div className="mt-9 grid grid-cols-3 gap-3">
               <div className="rounded-2xl border border-slate-200 bg-white p-4 text-center shadow-sm dark:border-slate-800 dark:bg-slate-950">
-                <p className="text-2xl font-extrabold text-blue-600">6+</p>
+                <p className="text-2xl font-extrabold text-blue-600">9+</p>
                 <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
                   GitHub Projects
                 </p>

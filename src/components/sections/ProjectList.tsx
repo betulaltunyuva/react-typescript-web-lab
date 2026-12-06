@@ -66,6 +66,12 @@ const projectVisuals: Record<string, ProjectVisual> = {
     gradient: "from-lime-400 via-emerald-500 to-teal-600",
     shadow: "shadow-emerald-500/20",
   },
+  SepsisAI: {
+    icon: "🩺",
+    label: "Clinical Machine Learning",
+    gradient: "from-red-500 via-rose-600 to-fuchsia-700",
+    shadow: "shadow-red-500/20",
+  },
 };
 
 const defaultVisual: ProjectVisual = {

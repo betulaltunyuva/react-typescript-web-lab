@@ -96,6 +96,7 @@ The portfolio currently showcases these projects:
 | 🎓 [LearnLens AI](https://github.com/betulaltunyuva/learnlens-ai) | AI & LLM | Python, Gemini, RAG, Streamlit |
 | 🌐 [Self-Healing SDN](https://github.com/betulaltunyuva/smart-sdn-gns3) | Networking | Python, OpenFlow, OS-Ken, GNS3 |
 | 🧩 [SOM Customer Segmentation](https://github.com/betulaltunyuva/som-customer-segmentation) | Machine Learning | Python, SOM, K-Means, Pandas |
+| 🩺 [SepsisAI](https://github.com/betulaltunyuva/sepsis-ai) | Machine Learning | Python, LightGBM, PyTorch, SHAP, Streamlit |
 
 Want to add a project? Just add an entry to [`public/data/projects.json`](public/data/projects.json). No code changes are needed.
 
