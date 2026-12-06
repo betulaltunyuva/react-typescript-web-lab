@@ -78,5 +78,16 @@
     "category": "machine-learning",
     "featured": false,
     "sourceUrl": "https://github.com/betulaltunyuva/som-customer-segmentation"
+  },
+  {
+    "id": 9,
+    "title": "SepsisAI",
+    "description": "Predicts sepsis in the ICU hours before diagnosis on 40,336 PhysioNet patients, with SHAP-explained alarms, hospital adaptation, and a live Streamlit dashboard.",
+    "tech": ["Python", "LightGBM", "PyTorch", "SHAP", "Streamlit"],
+    "year": 2026,
+    "category": "machine-learning",
+    "featured": true,
+    "demoUrl": "https://sepsisai-demo.streamlit.app",
+    "sourceUrl": "https://github.com/betulaltunyuva/sepsis-ai"
   }
 ]
