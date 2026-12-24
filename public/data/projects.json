@@ -32,8 +32,8 @@
   {
     "id": 4,
     "title": "Smart Human Counting",
-    "description": "Counts people in crowded videos with a YOLO26n model fine-tuned on my own hand-labeled dataset and ByteTrack tracking.",
-    "tech": ["Python", "YOLO26", "Roboflow", "ByteTrack"],
+    "description": "Counts people entering and leaving in videos and measures crowd density, with YOLOv8s trained on a custom 1,184-image dataset (test mAP50 0.941) and ByteTrack.",
+    "tech": ["Python", "YOLOv8", "ByteTrack", "OpenVINO", "Gradio"],
     "year": 2026,
     "category": "machine-learning",
     "featured": true,
@@ -89,5 +89,15 @@
     "featured": true,
     "demoUrl": "https://sepsisai-demo.streamlit.app",
     "sourceUrl": "https://github.com/betulaltunyuva/sepsis-ai"
+  },
+  {
+    "id": 10,
+    "title": "FaultProof AI",
+    "description": "Seven AI agents that find the root cause of microservice failures with evidence, repair them through rule-checked actions, and prove the fix with a real transaction.",
+    "tech": ["Python", "LangGraph", "Gemini", "FastAPI", "Docker", "React"],
+    "year": 2026,
+    "category": "machine-learning",
+    "featured": true,
+    "sourceUrl": "https://github.com/betulaltunyuva/faultproof-ai"
   }
 ]

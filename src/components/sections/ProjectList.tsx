@@ -72,6 +72,12 @@ const projectVisuals: Record<string, ProjectVisual> = {
     gradient: "from-red-500 via-rose-600 to-fuchsia-700",
     shadow: "shadow-red-500/20",
   },
+  "FaultProof AI": {
+    icon: "🔧",
+    label: "Self-Healing Systems",
+    gradient: "from-slate-600 via-blue-700 to-emerald-600",
+    shadow: "shadow-blue-500/20",
+  },
 };
 
 const defaultVisual: ProjectVisual = {

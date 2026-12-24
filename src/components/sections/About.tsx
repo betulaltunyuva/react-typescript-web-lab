@@ -61,7 +61,7 @@ export default function About() {
 
             <div className="mt-9 grid grid-cols-3 gap-3">
               <div className="rounded-2xl border border-slate-200 bg-white p-4 text-center shadow-sm dark:border-slate-800 dark:bg-slate-950">
-                <p className="text-2xl font-extrabold text-blue-600">9+</p>
+                <p className="text-2xl font-extrabold text-blue-600">10+</p>
                 <p className="mt-1 text-xs font-medium text-slate-500 dark:text-slate-400">
                   GitHub Projects
                 </p>
