@@ -1,21 +1,21 @@
 <div align="center">
 
-<a href="https://betulaltunyuva.github.io/react-typescript-web-lab/">
+<a href="https://betulaltunyuva.github.io/">
   <img src="web-images/banner.svg" alt="React TypeScript Web Lab — a modern, responsive developer portfolio" width="100%" />
 </a>
 
 <br>
 <br>
 
-[![CI](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/main.yml?branch=main&style=flat-square&label=CI)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/main.yml)
-[![Deploy](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/react-typescript-web-lab/deploy.yml?branch=main&style=flat-square&label=Deploy)](https://github.com/betulaltunyuva/react-typescript-web-lab/actions/workflows/deploy.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/betulaltunyuva.github.io/main.yml?branch=main&style=flat-square&label=CI)](https://github.com/betulaltunyuva/betulaltunyuva.github.io/actions/workflows/main.yml)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/betulaltunyuva/betulaltunyuva.github.io/deploy.yml?branch=main&style=flat-square&label=Deploy)](https://github.com/betulaltunyuva/betulaltunyuva.github.io/actions/workflows/deploy.yml)
 ![React](https://img.shields.io/badge/React-19.2-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7.3-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.2-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-**[🌐 Live Demo](https://betulaltunyuva.github.io/react-typescript-web-lab/)** · **[📸 Screenshots](#-screenshots)** · **[🚀 Getting Started](#-getting-started)**
+**[🌐 Live Demo](https://betulaltunyuva.github.io/)** · **[📸 Screenshots](#-screenshots)** · **[🚀 Getting Started](#-getting-started)**
 
 </div>
 
@@ -134,7 +134,7 @@ flowchart LR
 <summary><b>📁 Project Structure</b></summary>
 
 ```text
-react-typescript-web-lab/
+betulaltunyuva.github.io/
 ├── .github/workflows/
 │   ├── main.yml            # CI: lint + build on Node 20/22/24
 │   └── deploy.yml          # Deploy to GitHub Pages
@@ -168,13 +168,13 @@ Curious about the styling choices? Breakpoints, layout decisions, and design tok
 **Requirements:** Node.js 20.19 or newer
 
 ```bash
-git clone https://github.com/betulaltunyuva/react-typescript-web-lab.git
-cd react-typescript-web-lab
+git clone https://github.com/betulaltunyuva/betulaltunyuva.github.io.git
+cd betulaltunyuva.github.io
 npm install
 npm run dev
 ```
 
-Then open the address shown in the terminal (usually `http://localhost:5173/react-typescript-web-lab/`).
+Then open the address shown in the terminal (usually `http://localhost:5173/`).
 
 | Command | Description |
 |---|---|
@@ -184,7 +184,7 @@ Then open the address shown in the terminal (usually `http://localhost:5173/reac
 | `npm run preview` | Preview the production build locally |
 
 > [!TIP]
-> The site is served under the `/react-typescript-web-lab/` base path (see `vite.config.ts`). When loading files from `public/`, prefix them with `import.meta.env.BASE_URL` so they also work on GitHub Pages.
+> The site is served from the root of `betulaltunyuva.github.io` (`base` in `vite.config.ts`). When loading files from `public/`, prefix them with `import.meta.env.BASE_URL` so they keep working if the base path changes.
 
 ---
 
@@ -228,7 +228,7 @@ This project is licensed under the [MIT License](LICENSE).
 Software Engineering Student
 
 [![GitHub](https://img.shields.io/badge/GitHub-betulaltunyuva-181717?style=for-the-badge&logo=github)](https://github.com/betulaltunyuva)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://betulaltunyuva.github.io/react-typescript-web-lab/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://betulaltunyuva.github.io/)
 
 <sub>Built with React, TypeScript, Tailwind CSS, and curiosity ✨</sub>
 
